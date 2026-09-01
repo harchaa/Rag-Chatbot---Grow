@@ -2,10 +2,10 @@
   "id": "hdfc-short-term-opportunities",
   "source_url": "https://groww.in/mutual-funds/hdfc-short-term-opportunities-fund-direct-growth",
   "source_type": "groww_scheme_page",
-  "fetched_at": "2026-08-01",
+  "fetched_at": "2026-09-01",
   "scheme": {
-    "fund_name": "HDFC Short Term Debt Fund",
-    "scheme_name": "HDFC Short Term Debt Fund Direct Plan Growth",
+    "fund_name": "HDFC Short Term Fund",
+    "scheme_name": "HDFC Short Term Fund Direct Plan Growth",
     "amc": "HDFC Mutual Fund",
     "category": "Debt",
     "sub_category": "Short Duration",
@@ -19,7 +19,7 @@
     "riskometer": "Moderately Low"
   },
   "facts": {
-    "expense_ratio_pct": "0.39",
+    "expense_ratio_pct": "0.4",
     "exit_load": "Nil",
     "lock_in": "No lock-in period",
     "min_sip": 100,
@@ -30,19 +30,19 @@
     "lumpsum_allowed": true,
     "stamp_duty": "0.005% (from July 1st, 2020)",
     "registrar": "CAMS",
-    "aum_crore": 15008.2598,
-    "nav": 35.3099,
-    "nav_date": "31-Jul-2026",
+    "aum_crore": 15080.9813,
+    "nav": 35.3343,
+    "nav_date": "31-Aug-2026",
     "taxation": "Returns are taxed as per your Income Tax slab."
   },
   "sections": [
     {
       "title": "Overview",
-      "text": "HDFC Short Term Debt Fund is a Short Duration Debt mutual fund offered by HDFC Mutual Fund. Its riskometer classification is Moderately Low. Its benchmark index is CRISIL Short Duration Debt A-II Index. The fund manager is Anil Bamboli. It was launched on 01-Jan-2013. Its ISIN is INF179K01YM7."
+      "text": "HDFC Short Term Fund is a Short Duration Debt mutual fund offered by HDFC Mutual Fund. Its riskometer classification is Moderately Low. Its benchmark index is CRISIL Short Duration Debt A-II Index. The fund manager is Anil Bamboli. It was launched on 01-Jan-2013. Its ISIN is INF179K01YM7."
     },
     {
       "title": "Fees and Charges",
-      "text": "The expense ratio of HDFC Short Term Debt Fund is 0.39%. The exit load is: Nil. Stamp duty is 0.005% (from July 1st, 2020)."
+      "text": "The expense ratio of HDFC Short Term Fund is 0.4%. The exit load is: Nil. Stamp duty is 0.005% (from July 1st, 2020)."
     },
     {
       "title": "Investment Limits",
@@ -50,15 +50,15 @@
     },
     {
       "title": "Taxation",
-      "text": "Taxation for HDFC Short Term Debt Fund (category: Debt): Returns are taxed as per your Income Tax slab."
+      "text": "Taxation for HDFC Short Term Fund (category: Debt): Returns are taxed as per your Income Tax slab."
     },
     {
       "title": "Fund Size and NAV",
-      "text": "The assets under management (AUM) is approximately ₹15,008.26 crore. The latest NAV is ₹35.3099 as of 31-Jul-2026."
+      "text": "The assets under management (AUM) is approximately ₹15,080.98 crore. The latest NAV is ₹35.3343 as of 31-Aug-2026."
     },
     {
       "title": "Fund House and Registrar",
-      "text": "The registrar and transfer agent (RTA) for HDFC Short Term Debt Fund is CAMS. The AMC (HDFC Mutual Fund) registered address is \"HDFC House\", 2nd Floor, H. T. Parekh Marg, 165-166, BackbayReclamation, Churchgate Mumbai 400020."
+      "text": "The registrar and transfer agent (RTA) for HDFC Short Term Fund is CAMS. The AMC (HDFC Mutual Fund) registered address is \"HDFC House\", 2nd Floor, H. T. Parekh Marg, 165-166, BackbayReclamation, Churchgate Mumbai 400020."
     },
     {
       "title": "Scheme Description",
