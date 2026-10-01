@@ -2,7 +2,7 @@
   "id": "hdfc-multi-cap",
   "source_url": "https://groww.in/mutual-funds/hdfc-multi-cap-fund-direct-growth",
   "source_type": "groww_scheme_page",
-  "fetched_at": "2026-09-01",
+  "fetched_at": "2026-10-01",
   "scheme": {
     "fund_name": "HDFC Multi Cap Fund",
     "scheme_name": "HDFC Multi Cap Fund Direct Growth",
@@ -30,9 +30,9 @@
     "lumpsum_allowed": true,
     "stamp_duty": "0.005% (from July 1st, 2020)",
     "registrar": "Cams",
-    "aum_crore": 20582.743,
-    "nav": 20.064,
-    "nav_date": "31-Aug-2026",
+    "aum_crore": 20649.14092625,
+    "nav": 18.955,
+    "nav_date": "30-Sep-2026",
     "taxation": "If you redeem within one year, returns are taxed at 20%. If you redeem after one year, returns exceeding Rs 1.25 lakh in a financial year are taxed at 12.5%."
   },
   "sections": [
@@ -54,7 +54,7 @@
     },
     {
       "title": "Fund Size and NAV",
-      "text": "The assets under management (AUM) is approximately ₹20,582.74 crore. The latest NAV is ₹20.064 as of 31-Aug-2026."
+      "text": "The assets under management (AUM) is approximately ₹20,649.14 crore. The latest NAV is ₹18.955 as of 30-Sep-2026."
     },
     {
       "title": "Fund House and Registrar",

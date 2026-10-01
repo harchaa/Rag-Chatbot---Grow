@@ -2,7 +2,7 @@
   "id": "hdfc-equity",
   "source_url": "https://groww.in/mutual-funds/hdfc-equity-fund-direct-growth",
   "source_type": "groww_scheme_page",
-  "fetched_at": "2026-09-01",
+  "fetched_at": "2026-10-01",
   "scheme": {
     "fund_name": "HDFC Flexi Cap Direct Plan-Growth",
     "scheme_name": "HDFC Flexi Cap Direct Plan Growth",
@@ -30,9 +30,9 @@
     "lumpsum_allowed": true,
     "stamp_duty": "0.005% (from July 1st, 2020)",
     "registrar": "CAMS",
-    "aum_crore": 110736.41185,
-    "nav": 2303.716,
-    "nav_date": "31-Aug-2026",
+    "aum_crore": 113606.46602051,
+    "nav": 2169.071,
+    "nav_date": "30-Sep-2026",
     "taxation": "If you redeem within one year, returns are taxed at 20%. If you redeem after one year, returns exceeding Rs 1.25 lakh in a financial year are taxed at 12.5%."
   },
   "sections": [
@@ -54,7 +54,7 @@
     },
     {
       "title": "Fund Size and NAV",
-      "text": "The assets under management (AUM) is approximately ₹110,736.41 crore. The latest NAV is ₹2303.716 as of 31-Aug-2026."
+      "text": "The assets under management (AUM) is approximately ₹113,606.47 crore. The latest NAV is ₹2169.071 as of 30-Sep-2026."
     },
     {
       "title": "Fund House and Registrar",
