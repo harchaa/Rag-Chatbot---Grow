@@ -2,7 +2,7 @@
   "id": "hdfc-gold-etf-fof",
   "source_url": "https://groww.in/mutual-funds/hdfc-gold-etf-fund-of-fund-direct-plan-growth",
   "source_type": "groww_scheme_page",
-  "fetched_at": "2026-10-01",
+  "fetched_at": "2026-11-01",
   "scheme": {
     "fund_name": "HDFC Gold ETF Fund",
     "scheme_name": "HDFC Gold ETF Fund of Fund Direct Plan Growth",
@@ -22,17 +22,17 @@
     "expense_ratio_pct": "0.2",
     "exit_load": "Exit load of 1%, if redeemed within 15 days.",
     "lock_in": "No lock-in period",
-    "min_sip": 100,
-    "min_lumpsum": 100,
-    "min_additional": 100,
+    "min_sip": 0,
+    "min_lumpsum": 0,
+    "min_additional": 0,
     "min_withdrawal": 100,
-    "sip_allowed": true,
-    "lumpsum_allowed": true,
+    "sip_allowed": false,
+    "lumpsum_allowed": false,
     "stamp_duty": "0.005% (from July 1st, 2020)",
     "registrar": "CAMS",
-    "aum_crore": 12359.1573,
-    "nav": 45.8842,
-    "nav_date": "30-Sep-2026",
+    "aum_crore": 12013.27,
+    "nav": 43.4533,
+    "nav_date": "30-Oct-2026",
     "taxation": "If you redeem within two years, returns are taxed as per your Income Tax slab. If you redeem after two years, returns are taxed at 12.5%."
   },
   "sections": [
@@ -46,7 +46,7 @@
     },
     {
       "title": "Investment Limits",
-      "text": "The minimum SIP investment is ₹100. The minimum lumpsum (one-time) investment is ₹100. The minimum additional investment is ₹100. The minimum withdrawal amount is ₹100. Lock-in: No lock-in period. SIP investment is allowed."
+      "text": "The minimum SIP investment is ₹0. The minimum lumpsum (one-time) investment is ₹0. The minimum additional investment is ₹0. The minimum withdrawal amount is ₹100. Lock-in: No lock-in period. SIP investment is not allowed."
     },
     {
       "title": "Taxation",
@@ -54,7 +54,7 @@
     },
     {
       "title": "Fund Size and NAV",
-      "text": "The assets under management (AUM) is approximately ₹12,359.16 crore. The latest NAV is ₹45.8842 as of 30-Sep-2026."
+      "text": "The assets under management (AUM) is approximately ₹12,013.27 crore. The latest NAV is ₹43.4533 as of 30-Oct-2026."
     },
     {
       "title": "Fund House and Registrar",
