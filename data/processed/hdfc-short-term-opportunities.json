@@ -2,13 +2,13 @@
   "id": "hdfc-short-term-opportunities",
   "source_url": "https://groww.in/mutual-funds/hdfc-short-term-opportunities-fund-direct-growth",
   "source_type": "groww_scheme_page",
-  "fetched_at": "2026-11-01",
+  "fetched_at": "2026-12-01",
   "scheme": {
     "fund_name": "HDFC Short Term Fund",
     "scheme_name": "HDFC Short Term Fund Direct Plan Growth",
     "amc": "HDFC Mutual Fund",
     "category": "Debt",
-    "sub_category": "Short Duration",
+    "sub_category": "Short Term",
     "plan_type": "Direct",
     "scheme_type": "Growth",
     "isin": "INF179K01YM7",
@@ -30,15 +30,15 @@
     "lumpsum_allowed": true,
     "stamp_duty": "0.005% (from July 1st, 2020)",
     "registrar": "CAMS",
-    "aum_crore": 14218.52,
-    "nav": 35.3019,
-    "nav_date": "30-Oct-2026",
+    "aum_crore": 13966.76,
+    "nav": 35.5488,
+    "nav_date": "01-Dec-2026",
     "taxation": "Returns are taxed as per your Income Tax slab."
   },
   "sections": [
     {
       "title": "Overview",
-      "text": "HDFC Short Term Fund is a Short Duration Debt mutual fund offered by HDFC Mutual Fund. Its riskometer classification is Moderately Low. Its benchmark index is CRISIL Short Duration Debt A-II Index. The fund manager is Anil Bamboli. It was launched on 01-Jan-2013. Its ISIN is INF179K01YM7."
+      "text": "HDFC Short Term Fund is a Short Term Debt mutual fund offered by HDFC Mutual Fund. Its riskometer classification is Moderately Low. Its benchmark index is CRISIL Short Duration Debt A-II Index. The fund manager is Anil Bamboli. It was launched on 01-Jan-2013. Its ISIN is INF179K01YM7."
     },
     {
       "title": "Fees and Charges",
@@ -54,7 +54,7 @@
     },
     {
       "title": "Fund Size and NAV",
-      "text": "The assets under management (AUM) is approximately ₹14,218.52 crore. The latest NAV is ₹35.3019 as of 30-Oct-2026."
+      "text": "The assets under management (AUM) is approximately ₹13,966.76 crore. The latest NAV is ₹35.5488 as of 01-Dec-2026."
     },
     {
       "title": "Fund House and Registrar",
